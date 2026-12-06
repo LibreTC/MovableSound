@@ -9,6 +9,6 @@
     "removeComments": true,
     "allowSyntheticDefaultImports": true,
     "rootDir": "./src",
-    "outDir": "./behavior/scripts"
+    "outDir": "./build"
   }
 }
